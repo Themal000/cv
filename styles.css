@@ -1,0 +1,148 @@
+@font-face {
+  font-family: "Blackcraft";
+  src: url("Blackcraft.ttf");
+}
+
+body {
+  color: azure;
+  background-color: #111111;
+  font-size: 20px;
+  font-weight: normal;
+  font-family: "Blackcraft", monospace;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding-top: 15px;
+  padding-bottom: 320px;
+}
+
+.card {
+  
+  padding: 15px 50px;
+  background: black;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+a {
+  color: #885d00;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #a87300;
+}
+
+.DS {
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 3px 5px 13px rgba(230, 125, 34, 0.582);
+}
+
+
+
+.info {
+  display: flex;
+  margin: 20px 5px;
+}
+
+@media (max-width: 767px){
+  .info{
+    display: block;
+    text-align: center;
+  }
+}
+.info p {
+  margin: 0;
+  font-style: italic;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+.info-text {
+  margin-left: 20px;
+}
+.bestmoments {
+  background: #916300;
+}
+.worstmoments {
+  background: #6b4900;
+}
+.weapons {
+  background: #583c00;
+}
+
+.table {
+  width: 100%;
+  text-align: center;
+}
+.table td:nth-child(1),
+.table td:nth-child(3) {
+  color: gray;
+}
+
+.contact h2 {
+  text-align: center;
+}
+
+.form-group label {
+  display: block;
+  font-size: 18px;
+  color: gray;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-bottom: 1px solid gray;
+  padding: 15px 0 10px;
+  font-size: 16px;
+  color: white;
+  background: transparent;
+  outline: none;
+}
+
+.row {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.row > .form-group {
+  width: 50%;
+}
+.row > .form-group:first-child {
+  margin-right: 20px;
+}
+.button{
+  border-radius: 5px;
+  background: rgb(214, 214, 214);
+  border: none;
+
+}
+.button:hover{
+  cursor: progress;
+  background-color: rgb(3, 3, 3);
+  color: azure;
+  box-shadow: 3px 5px 13px rgba(230, 125, 34, 0.582);
+}
+
+/* position */
+/* .position{
+  position: relative;
+  border: 4px solid white;
+  margin-top: 40px;
+  padding: 20px;
+  height: 400px;
+}
+.box{
+  position: fixed;
+  bottom: 0;
+  width: 50px;
+  height: 50px;
+  background: coral;
+} */
